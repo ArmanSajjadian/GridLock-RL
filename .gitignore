@@ -1,0 +1,6 @@
+__pycache__/
+runs/
+results/
+regenerated/
+figures_repro/
+paper/
